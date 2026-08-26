@@ -1,39 +1,155 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Rock Paper Scissors Game</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <h1>Rock Paper Scissors</h1>
-    <div class="choices">
-      <div class="choice" id="rock">
-        <img src="rock.png" />
-      </div>
-      <div class="choice" id="paper">
-        <img src="paper.png" />
-      </div>
-      <div class="choice" id="scissors">
-        <img src="scissors.png" />
-      </div>
-    </div>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <div class="score-board">
-      <div class="score">
-        <p id="user-score">0</p>
-        <p>You</p>
-      </div>
-      <div class="score">
-        <p id="comp-score">0</p>
-        <p>Comp</p>
-      </div>
-    </div>
+  <title>RPS — Rock Paper Scissors</title>
 
-    <div class="msg-container">
-      <p id="msg">Play your move</p>
-    </div>
-    <script src="script.js"></script>
-  </body>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="background">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div class="grid"></div>
+  </div>
+
+  <main class="game-container">
+
+    <!-- HEADER -->
+    <header class="header">
+
+      <div class="status">
+        <span class="status-dot"></span>
+        LIVE MATCH
+      </div>
+
+      <h1>
+        ROCK <span>•</span> PAPER <span>•</span> SCISSORS
+      </h1>
+
+      <p class="subtitle">
+        Choose your weapon and defeat the computer.
+      </p>
+
+    </header>
+
+
+    <!-- SCORE -->
+    <section class="score-board">
+
+      <div class="player">
+
+        <div class="player-label">
+          PLAYER
+        </div>
+
+        <div class="score-wrapper">
+          <span id="user-score">0</span>
+        </div>
+
+        <p>YOU</p>
+
+      </div>
+
+
+      <div class="vs">
+        <span>VS</span>
+      </div>
+
+
+      <div class="player">
+
+        <div class="player-label">
+          OPPONENT
+        </div>
+
+        <div class="score-wrapper">
+          <span id="comp-score">0</span>
+        </div>
+
+        <p>COMP</p>
+
+      </div>
+
+    </section>
+
+
+    <!-- CHOICES -->
+    <section class="game-section">
+
+      <div class="section-title">
+        <span></span>
+        SELECT YOUR MOVE
+        <span></span>
+      </div>
+
+      <div class="choices">
+
+        <div class="choice" id="rock">
+          <div class="choice-ring"></div>
+          <img src="rock.png" alt="Rock" />
+          <p>ROCK</p>
+        </div>
+
+        <div class="choice" id="paper">
+          <div class="choice-ring"></div>
+          <img src="paper.png" alt="Paper" />
+          <p>PAPER</p>
+        </div>
+
+        <div class="choice" id="scissors">
+          <div class="choice-ring"></div>
+          <img src="scissors.png" alt="Scissors" />
+          <p>SCISSORS</p>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- MESSAGE -->
+    <section class="message-container">
+
+      <div class="message-label">
+        MATCH STATUS
+      </div>
+
+      <div id="msg" class="draw">
+        PLAY YOUR MOVE
+      </div>
+
+    </section>
+
+
+    <!-- RESET BUTTON -->
+    <button id="reset-btn" class="reset-btn">
+      <span class="reset-icon">↻</span>
+      RESET GAME
+    </button>
+
+
+    <!-- FOOTER -->
+    <footer>
+      <p>Choose wisely • Every move counts</p>
+    </footer>
+
+  </main>
+
+
+  <script src="script.js"></script>
+
+</body>
 </html>
